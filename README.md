@@ -11,7 +11,7 @@ I built this project to practice end-to-end data cleaning in Power Query and das
 * **Job Titles:** Grouped custom write-in responses into standard categories (Data Analyst, Data Scientist, Data Engineer, Data Architect, Database Developer, Student/Looking, and Other).
 * **Salary Ranges:** Split text brackets (e.g., `$41k-$65k`) into minimum and maximum columns to calculate an average midpoint salary in thousands (`$K`).
 * **Countries:** Consolidated low-frequency entries into an "Other" bucket to keep the treemap and bar charts readable.
-* **Column Cleanup:** Removed unused browser, timestamp, and survey metadata columns.
+* **Column Cleanup:** Removed unused tracking columns such as Browser, OS, City and Referrer.
 
 ## Key Takeaways
 * **Compensation:** Data Scientists reported the highest average salary at $94K, followed by Data Engineers ($65K), Data Architects ($64K), and Data Analysts ($55K).
